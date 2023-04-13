@@ -1,5 +1,9 @@
 Welcome to the PB wiki!
 
+# Travel dairies
+## Social media diaries
+### Learning diaries
+
 
 ![](https://github.com/H-division-2022-2023-even/PB/blob/main/Untitled.png)
 
